@@ -42,9 +42,9 @@ func decisionDirection():
 			direction= Vector2i(1,1)
 		elif  pif2 < 0.6:
 			direction = Vector2(1,-1)
-		elif  pif2 < 0.6:
+		elif  pif2 < 0.63:
 			direction = Vector2(-1,-1)
-		elif  pif2 < 0.6:
+		elif  pif2 < 0.5:
 			direction = Vector2(-1,1)
 		else:
 			direction = Vector2i.ZERO

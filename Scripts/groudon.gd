@@ -111,6 +111,7 @@ func marcheSurLeau():
 	if estComprisEntre(terrainId,5,7):
 		return true
 	return false
+	
 func gestionCamera():
 	$Camera2D.limit_left = 0
 	$Camera2D.limit_right = get_viewport_rect().size.x
