@@ -1,0 +1,40 @@
+[gd_scene load_steps=4 format=3 uid="uid://djsi3o1mvbpcf"]
+
+[ext_resource type="Script" uid="uid://d0qjbb0jy3seu" path="res://Scripts/hud.gd" id="1_e0onf"]
+[ext_resource type="AudioStream" uid="uid://cwp0mmyajatt1" path="res://Musiques/animalPasCrossing.mp3" id="2_bjfho"]
+[ext_resource type="AudioStream" uid="uid://d3qjuefyijkh4" path="res://Musiques/clicMenu.wav" id="3_6fbih"]
+
+[node name="Hud" type="CanvasLayer"]
+script = ExtResource("1_e0onf")
+
+[node name="BoutonStart" type="Button" parent="."]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -20.0
+offset_right = 20.0
+offset_bottom = 20.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Texte" type="Label" parent="."]
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -750.0
+offset_right = -749.0
+offset_bottom = 23.0
+grow_horizontal = 2
+
+[node name="AnimalCrossingTitle" type="AudioStreamPlayer2D" parent="."]
+stream = ExtResource("2_bjfho")
+
+[node name="CliqueSound" type="AudioStreamPlayer2D" parent="."]
+stream = ExtResource("3_6fbih")
+
+[node name="ButtonBots" type="Button" parent="."]
+offset_right = 8.0
+offset_bottom = 8.0
